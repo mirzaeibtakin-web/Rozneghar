@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.next-check/
+*.dump
+data/
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.*
+!.env.example
+.initial-admin.txt
+work/
+outputs/
+*.sqlite*
